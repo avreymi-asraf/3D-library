@@ -1,0 +1,4 @@
+{"data": {"result": {"totalCount": 2917, "items": [
+ {"id": "359285", "name": "KLAMMA - Locking Cable Clip", "slug": "klamma-locking-cable-clip", "datePublished": "2026-05-23T08:59:42.080950+00:00", "ratingAvg": "4.9022801303", "ratingCount": 307, "likesCount": 17217, "downloadCount": 43176, "makesCount": 381, "premium": false, "price": null, "user": {"handle": "bequ3", "publicUsername": "FH"}, "image": {"filePath": "media/prints/d8a9826f/images/12979836.png"}},
+ {"id": "424351", "name": "KLIPPT - Locking Cable Clip", "slug": "klippt-locking-cable-clip", "datePublished": "2026-05-23T09:06:53.688864+00:00", "ratingAvg": "4.9393939394", "ratingCount": 132, "likesCount": 3654, "downloadCount": 12150, "makesCount": 157, "premium": true, "price": null, "user": {"handle": "bequ3", "publicUsername": "FH"}, "image": null}
+]}}}
