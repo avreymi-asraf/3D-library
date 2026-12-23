@@ -11,5 +11,16 @@ Searched Printables, MakerWorld, Thangs and GitHub with eight wordings. Pages an
 | [Bottle/can holder](https://makerworld.com/en/models/19431), schiko | Most printed (5,674) | Bottom piece only: pyramid. One file per size | BY-NC-SA |
 
 Printables refused the automatic download with a bot check, so download by hand.
+## Second round, same day: 45 model pages, comments read
+
+Best ready-made for 330 ml: [Fridge Bottle Holder](https://makerworld.com/en/models/1539240-fridge-bottle-holder), Adivor. 3 on 3, one-piece parts,
+up to 65 mm, 95 g for both parts, 5.0 from 12 ratings. Standard Digital File License. Needs a Bambu account to download.
+Rob Engineering's rows are shifted by half a bottle, so not a true 3 on 3.
+Comments: wrong size is the top complaint, wave or V shapes fix it, joining pins break, some racks slide on glass.
+Comments can be read at `api.bambulab.com/v1/comment-service/commentandrating?designId=ID&offset=0&limit=20`
+and in the Printables API with `comments(targetObjectId: ID, targetType: print) { text }`.
+Not reachable: Thingiverse, Reddit, Amazon, BeerAdvocate, Cults3D. Snapmaker Space answers curl (HTML): five searches, no lying-bottle rack on the first page.
+Full comparison (Hebrew, private): https://claude.ai/artifact/UkatiGSmvG7jDWPw3kTNeA
+
 Result: own design in 3D-factory, `models/bottle-stacker/`.
 Sizes: 330 ml longneck 60.4 to 61.3 mm (O-I and Berlin Packaging catalogues), 500 ml 68.5 (O-I) to 70, can 66, slim can 53 to 58. Israeli brands not found.
