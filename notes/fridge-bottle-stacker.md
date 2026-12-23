@@ -24,3 +24,10 @@ Full comparison (Hebrew, private): https://claude.ai/artifact/UkatiGSmvG7jDWPw3k
 
 Result: own design in 3D-factory, `models/bottle-stacker/`.
 Sizes: 330 ml longneck 60.4 to 61.3 mm (O-I and Berlin Packaging catalogues), 500 ml 68.5 (O-I) to 70, can 66, slim can 53 to 58. Israeli brands not found.
+
+## Chosen, same day: schiko's universal model
+
+[Universal Fridge Stacking Aid](https://www.printables.com/model/1231854-universal-fridge-stacking-aid), CC BY-SA. The owner picked it and downloaded the file.
+Measured: 319 x 13.3 x 100 mm, wall 2.4, ten ridges 32 mm apart. Good for bottles up to about 63 mm (every second groove, 64 mm).
+66 mm cans and 70 mm bottles must take every third groove (96 mm): too far apart for a steady pile.
+Remix with 36 mm grooves: 3D-factory, `models/bottle-base-wave/`. Not printed yet.
